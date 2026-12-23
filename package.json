@@ -1,0 +1,25 @@
+{
+    "author": "Vinicius Ribeiro Siqueira",
+    "bin": {
+        "repograph": "bin/repograph.js"
+    },
+    "description": "Dependency and architecture analyzer for JavaScript/TypeScript projects: cycles, orphans, coupling metrics, HTML graph report.",
+    "engines": {
+        "node": ">=18"
+    },
+    "keywords": [
+        "dependency-graph",
+        "circular-dependencies",
+        "static-analysis",
+        "architecture",
+        "cli"
+    ],
+    "license": "MIT",
+    "main": "src/analyze.js",
+    "name": "repograph",
+    "scripts": {
+        "demo": "node bin/repograph.js examples/sample-project --html repograph-report.html",
+        "test": "node --test"
+    },
+    "version": "0.1.0"
+}
